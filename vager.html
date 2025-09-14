@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaafar Decoration - Social Media Links</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@400;500;600;700&display=swap">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏢</text></svg>">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #e67e22;
+            --accent-color: #3498db;
+            --light-color: #ecf0f1;
+            --dark-color: #121212;
+            --darker-color: #0a0a0a;
+            --success-color: #27ae60;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            --transition: all 0.3s ease;
+            --card-bg: #1e1e1e;
+            --text-color: #f0f0f0;
+            --text-muted: #a0a0a0;
+        }
+        
+        .light-mode {
+            --dark-color: #2c3e50;
+            --darker-color: #f5f7fa;
+            --card-bg: rgba(255, 255, 255, 0.95);
+            --text-color: #333;
+            --text-muted: #666;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, var(--darker-color) 0%, var(--dark-color) 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            line-height: 1.6;
+            color: var(--text-color);
+            transition: var(--transition);
+        }
+        
+        .container {
+            background-color: var(--card-bg);
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            width: 100%;
+            max-width: 500px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            animation: fadeIn 0.8s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: linear-gradient(to right, var(--secondary-color), var(--accent-color));
+        }
+        
+        .theme-switcher {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--card-bg);
+            border: 2px solid var(--secondary-color);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+            z-index: 100;
+        }
+        
+        .theme-switcher:hover {
+            transform: rotate(30deg);
+            box-shadow: 0 0 10px var(--secondary-color);
+        }
+        
+        .language-switcher {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            display: flex;
+            gap: 10px;
+        }
+        
+        .lang-btn {
+            background: transparent;
+            border: 2px solid var(--accent-color);
+            color: var(--text-color);
+            padding: 5px 10px;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 12px;
+            font-weight: bold;
+        }
+        
+        .lang-btn.active {
+            background: var(--accent-color);
+        }
+        
+        .lang-btn:hover {
+            transform: scale(1.05);
+        }
+        
+        .logo-container {
+            margin-bottom: 25px;
+            position: relative;
+        }
+        
+        .logo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--light-color);
+            box-shadow: var(--shadow);
+            padding: 5px;
+            background: var(--card-bg);
+            transition: var(--transition);
+            animation: pulse 2s infinite alternate;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.03); }
+        }
+        
+        .logo-border {
+            display: inline-block;
+            border-radius: 50%;
+            padding: 8px;
+            background: linear-gradient(to right, var(--secondary-color), var(--accent-color));
+            margin-bottom: 20px;
+            animation: rotateGradient 10s linear infinite;
+        }
+        
+        @keyframes rotateGradient {
+            0% { background: linear-gradient(to right, var(--secondary-color), var(--accent-color)); }
+            25% { background: linear-gradient(to bottom, var(--secondary-color), var(--accent-color)); }
+            50% { background: linear-gradient(to left, var(--secondary-color), var(--accent-color)); }
+            75% { background: linear-gradient(to top, var(--secondary-color), var(--accent-color)); }
+            100% { background: linear-gradient(to right, var(--secondary-color), var(--accent-color)); }
+        }
+        
+        .company-name {
+            color: var(--text-color);
+            margin-bottom: 5px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 28px;
+            letter-spacing: 0.5px;
+            transition: var(--transition);
+        }
+        
+        .company-tagline {
+            color: var(--secondary-color);
+            margin-bottom: 30px;
+            font-size: 18px;
+            font-weight: 500;
+            position: relative;
+            display: inline-block;
+            transition: var(--transition);
+        }
+        
+        .company-tagline::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 3px;
+            background: linear-gradient(to right, var(--secondary-color), var(--accent-color));
+            border-radius: 3px;
+        }
+        
+        .social-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            margin-bottom: 25px;
+        }
+        
+        .social-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 18px 25px;
+            border-radius: 12px;
+            color: white;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            font-size: 18px;
+            animation: slideIn 0.5s ease-out;
+        }
+        
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(-30px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        
+        .social-button:nth-child(2) {
+            animation-delay: 0.1s;
+        }
+        
+        .social-button:nth-child(3) {
+            animation-delay: 0.2s;
+        }
+        
+        .social-button:nth-child(4) {
+            animation-delay: 0.3s;
+        }
+        
+        .social-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to right, rgba(255,255,255,0.1), rgba(255,255,255,0.2));
+            z-index: -1;
+            transform: translateX(-100%);
+            transition: var(--transition);
+        }
+        
+        .social-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .social-button:hover::before {
+            transform: translateX(0);
+        }
+        
+        .social-button:active {
+            transform: translateY(0);
+        }
+        
+        .social-button i {
+            margin-right: 12px;
+            font-size: 24px;
+        }
+        
+        .whatsapp-btn {
+            background: linear-gradient(to right, #25D366, #128C7E);
+        }
+        
+        .viber-btn {
+            background: linear-gradient(to right, #7360F2, #5D2E8F);
+        }
+        
+        .tiktok-btn {
+            background: linear-gradient(to right, #000000, #69C9D0);
+        }
+        
+        .instagram-btn {
+            background: linear-gradient(to right, #833ab4, #fd1d1d, #fcb045);
+            background-size: 200% 200%;
+            animation: instagramGradient 3s ease infinite;
+        }
+        
+        @keyframes instagramGradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .facebook-btn {
+            background: linear-gradient(to right, #3b5998, #1877f2);
+        }
+        
+        .number-options {
+            display: none;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 15px;
+            background: rgba(30, 30, 30, 0.9);
+            padding: 20px;
+            border-radius: 12px;
+            animation: fadeIn 0.4s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .number-option {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            background: var(--darker-color);
+            border-radius: 10px;
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 600;
+            transition: var(--transition);
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        .number-option:hover {
+            background: var(--success-color);
+            color: white;
+            transform: translateX(5px);
+            box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+        }
+        
+        .number-option i {
+            margin-right: 10px;
+            font-size: 20px;
+        }
+        
+        .close-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: rgba(255, 255, 255, 0.1);
+            border: none;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            color: var(--text-color);
+            cursor: pointer;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+        
+        .close-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: rotate(90deg);
+        }
+        
+        .footer {
+            margin-top: 30px;
+            color: var(--text-muted);
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        
+        .footer a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+        }
+        
+        .footer a:hover {
+            color: var(--secondary-color);
+            text-decoration: underline;
+            transform: scale(1.05);
+        }
+        
+        .footer a i {
+            margin-right: 5px;
+        }
+        
+        .construction-icon {
+            font-size: 22px;
+            margin-right: 10px;
+            color: var(--secondary-color);
+        }
+        
+        /* RTL support for Arabic */
+        body[dir="rtl"] .company-name,
+        body[dir="rtl"] .company-tagline {
+            font-family: 'Tahoma', sans-serif;
+        }
+        
+        body[dir="rtl"] .social-button i {
+            margin-right: 0;
+            margin-left: 12px;
+        }
+        
+        body[dir="rtl"] .number-option i {
+            margin-right: 0;
+            margin-left: 10px;
+        }
+        
+        body[dir="rtl"] .footer a i {
+            margin-right: 0;
+            margin-left: 5px;
+        }
+        
+        body[dir="rtl"] .company-tagline::after {
+            left: auto;
+            right: 50%;
+            transform: translateX(50%);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px 20px;
+            }
+            
+            .logo {
+                width: 130px;
+                height: 130px;
+            }
+            
+            .company-name {
+                font-size: 24px;
+            }
+            
+            .company-tagline {
+                font-size: 16px;
+            }
+            
+            .social-button {
+                padding: 16px 20px;
+                font-size: 16px;
+            }
+            
+            .social-button i {
+                font-size: 22px;
+            }
+        }
+        
+        @media (max-width: 400px) {
+            .container {
+                padding: 25px 15px;
+            }
+            
+            .logo {
+                width: 110px;
+                height: 110px;
+            }
+            
+            .company-name {
+                font-size: 22px;
+            }
+            
+            .social-button {
+                padding: 14px 18px;
+                font-size: 15px;
+            }
+            
+            .social-button i {
+                font-size: 20px;
+                margin-right: 8px;
+            }
+            
+            body[dir="rtl"] .social-button i {
+                margin-right: 0;
+                margin-left: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="theme-switcher" id="theme-switcher">
+            <i class="fas fa-moon"></i>
+        </div>
+        
+        <div class="language-switcher">
+            <button class="lang-btn active" data-lang="en">EN</button>
+            <button class="lang-btn" data-lang="ar">AR</button>
+        </div>
+        
+        <div class="logo-container">
+            <div class="logo-border">
+                <img class="logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='20' y='30' width='60' height='40' fill='%23e67e22' stroke='%232c3e50' stroke-width='2'/%3E%3Crect x='25' y='35' width='50' height='30' fill='%23ecf0f1'/%3E%3Cline x1='35' y1='45' x2='65' y2='45' stroke='%232c3e50' stroke-width='2'/%3E%3Cline x1='35' y1='55' x2='65' y2='55' stroke='%232c3e50' stroke-width='2'/%3E%3C/svg%3E" alt="Jaafar Decoration Logo">
+            </div>
+            <h1 class="company-name" data-en="Jaafar Complex" data-ar="مــجــمــع جــعـــفــر">Jaafar Complex</h1>
+            <h2 class="company-tagline"><i class="fas fa-tools construction-icon"></i><span data-en="For Decoration and Gypsum Board" data-ar="للديــكــور والجبسوم بورد">For Decoration and Gypsum Board</span></h2>
+        </div>
+        
+        <div class="social-buttons">
+            <!-- WhatsApp Button -->
+            <a href="#" class="social-button whatsapp-btn" id="whatsapp-btn">
+                <i class="fab fa-whatsapp"></i> <span data-en="WhatsApp" data-ar="واتساب">WhatsApp</span>
+            </a>
+            
+            <div class="number-options" id="whatsapp-options">
+                <button class="close-btn" data-close="whatsapp-options">×</button>
+                <a href="https://wa.me/9647504474650" class="number-option" target="_blank">
+                    <i class="fas fa-phone-alt"></i> +964 750 447 4650
+                </a>
+                <a href="https://wa.me/9647704474650" class="number-option" target="_blank">
+                    <i class="fas fa-phone-alt"></i> +964 770 447 4650
+                </a>
+                <a href="https://wa.me/9647804474650" class="number-option" target="_blank">
+                    <i class="fas fa-phone-alt"></i> +964 780 447 4650
+                </a>
+            </div>
+            
+            <!-- Viber Button -->
+            <a href="#" class="social-button viber-btn" id="viber-btn">
+                <i class="fab fa-viber"></i> <span data-en="Viber" data-ar="فايبر">Viber</span>
+            </a>
+            
+            <div class="number-options" id="viber-options">
+                <button class="close-btn" data-close="viber-options">×</button>
+                <a href="viber://add?number=9647504474650" class="number-option">
+                    <i class="fas fa-phone-alt"></i> +964 750 447 4650
+                </a>
+                <a href="viber://add?number=9647704474650" class="number-option">
+                    <i class="fas fa-phone-alt"></i> +964 770 447 4650
+                </a>
+                <a href="viber://add?number=9647804474650" class="number-option">
+                    <i class="fas fa-phone-alt"></i> +964 780 447 4650
+                </a>
+            </div>
+            
+            <!-- TikTok Button -->
+            <a href="https://www.tiktok.com/@jaafar.for.decoration?_t=ZS-8zirQiK0euW&_r=1" class="social-button tiktok-btn" target="_blank">
+                <i class="fab fa-tiktok"></i> TikTok
+            </a>
+            
+            
+        </div>
+        
+        <footer class="footer">
+            <a href="https://www.instagram.com/alpha_teamy" target="_blank">
+                <i class="fas fa-code"></i> &copy; <span data-en="Alpha Team" data-ar="الفا تيم">Alpha Team</span>
+            </a>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Get buttons and options
+            const whatsappBtn = document.getElementById('whatsapp-btn');
+            const viberBtn = document.getElementById('viber-btn');
+            const whatsappOptions = document.getElementById('whatsapp-options');
+            const viberOptions = document.getElementById('viber-options');
+            const themeSwitcher = document.getElementById('theme-switcher');
+            const langButtons = document.querySelectorAll('.lang-btn');
+            
+            // Theme switcher functionality
+            themeSwitcher.addEventListener('click', function() {
+                document.body.classList.toggle('light-mode');
+                if (document.body.classList.contains('light-mode')) {
+                    themeSwitcher.innerHTML = '<i class="fas fa-sun"></i>';
+                } else {
+                    themeSwitcher.innerHTML = '<i class="fas fa-moon"></i>';
+                }
+            });
+            
+            // Language switcher functionality
+            langButtons.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const lang = this.getAttribute('data-lang');
+                    
+                    // Update active button
+                    langButtons.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Change page direction
+                    if (lang === 'ar') {
+                        document.body.dir = 'rtl';
+                        document.documentElement.lang = 'ar';
+                    } else {
+                        document.body.dir = 'ltr';
+                        document.documentElement.lang = 'en';
+                    }
+                    
+                    // Update all text elements
+                    document.querySelectorAll('[data-en], [data-ar]').forEach(element => {
+                        if (lang === 'ar' && element.getAttribute('data-ar')) {
+                            element.textContent = element.getAttribute('data-ar');
+                        } else if (element.getAttribute('data-en')) {
+                            element.textContent = element.getAttribute('data-en');
+                        }
+                    });
+                });
+            });
+            
+            // Toggle number options when WhatsApp button is clicked
+            whatsappBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                // Hide viber options if open
+                viberOptions.style.display = 'none';
+                // Toggle whatsapp options
+                whatsappOptions.style.display = whatsappOptions.style.display === 'flex' ? 'none' : 'flex';
+            });
+            
+            // Toggle number options when Viber button is clicked
+            viberBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                // Hide whatsapp options if open
+                whatsappOptions.style.display = 'none';
+                // Toggle viber options
+                viberOptions.style.display = viberOptions.style.display === 'flex' ? 'none' : 'flex';
+            });
+            
+            // Close buttons functionality
+            document.querySelectorAll('.close-btn').forEach(btn => {
+                btn.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    const optionsId = this.getAttribute('data-close');
+                    document.getElementById(optionsId).style.display = 'none';
+                });
+            });
+            
+            // Close number options when clicking outside
+            document.addEventListener('click', function(e) {
+                if (!e.target.closest('.number-options') && 
+                    !e.target.closest('#whatsapp-btn') && 
+                    !e.target.closest('#viber-btn')) {
+                    whatsappOptions.style.display = 'none';
+                    viberOptions.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
